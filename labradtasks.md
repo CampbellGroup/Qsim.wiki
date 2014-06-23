@@ -2,3 +2,4 @@
 
 * Mysterious connection on startup
 
+*check wavemeter funcs
