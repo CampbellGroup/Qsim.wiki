@@ -1,1 +1,1 @@
-* Node Client does not detect servers written for this lab that are already running (works for existing servers from UCB UCSB)
+* Node Client does not detect Arduino Counter when running (works for existing servers)
