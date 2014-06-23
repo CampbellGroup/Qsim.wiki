@@ -2,4 +2,3 @@
 
 * Mysterious connection on startup
 
-*
