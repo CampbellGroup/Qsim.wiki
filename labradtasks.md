@@ -8,6 +8,7 @@
 
 * Titles for LivePlot Windows create N windows for an N character title
 
+* Script Scanner requires node client to run twice for server to open
 
 
 
