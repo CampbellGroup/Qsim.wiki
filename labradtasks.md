@@ -1,5 +1,11 @@
 * Node Client does not detect Arduino Counter when running (works for existing servers)
 
-* Mysterious connection on startup
+* Mysterious connections on startup
 
-*check wavemeter funcs
+* check wavemeter funcs
+
+* PMT running after turning on/off (multiple calls to get_counts() due to GUI restart?)
+
+
+
+
