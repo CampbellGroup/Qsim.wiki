@@ -10,5 +10,6 @@
 
 * Script Scanner requires node client to run twice for server to open
 
+* Wavemeter update exposure gets stuck in loop if moved too fast
 
 
