@@ -6,6 +6,8 @@
 
 * PMT running after turning on/off (multiple calls to get_counts() due to GUI restart?)
 
+* Titles for LivePlot Windows create N windows for an N character title
+
 
 
 
